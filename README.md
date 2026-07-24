@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Accredian Enterprise Landing Page Clone
 
-## Getting Started
+This project is a partial clone of the Accredian Enterprise landing page built with Next.js (App Router).
 
-First, run the development server:
+## Tech Stack
+- **Framework:** Next.js 15 (App Router)
+- **Styling:** Tailwind CSS, class-variance-authority, clsx, tailwind-merge
+- **Components:** React functional components
+- **State & Hooks:** React Hooks (useState, useEffect)
+- **Form Validation:** React Hook Form, Zod
+- **Icons:** Lucide React
+- **Animations:** Framer Motion
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Project Approach
+- **Component-Driven:** Broken down the UI into logical, reusable components (Buttons, Cards, Inputs, Accordions).
+- **Section-Based Architecture:** The main page is composed of distinct sections (Hero, Benefits, Programs, CTA) making the code highly readable and maintainable.
+- **Mock API Integration:** Next.js Route Handlers (`app/api/...`) simulate backend data fetching for Programs, FAQs, Testimonials, and Lead Capture.
+- **Responsive Design:** Utilized Tailwind's utility classes to ensure a seamless experience across mobile, tablet, and desktop viewports.
+- **Modern Aesthetics:** Implemented smooth scrolling, micro-animations, glassmorphism (navbar), and premium color palettes inspired by enterprise SaaS design.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Setup Instructions
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install Dependencies**
+   Ensure you have `pnpm` installed. Run the following command in the project root:
+   ```bash
+   pnpm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Run the Development Server**
+   ```bash
+   pnpm run dev
+   ```
 
-## Learn More
+3. **Open the Application**
+   Navigate to [http://localhost:3000](http://localhost:3000) in your browser.
 
-To learn more about Next.js, take a look at the following resources:
+## AI Usage
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+AI tools used:
+- ChatGPT
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+How AI helped:
+- Planned the project structure and reusable components.
+- Suggested Tailwind CSS layouts and responsive design approaches.
+- Assisted in creating Next.js API routes with mock data.
+- Helped draft the README and improve code organization.
 
-## Deploy on Vercel
+Manual work:
+- Implemented and customized all components.
+- Refined the responsive layout and spacing.
+- Improved code readability and component reusability.
+- Tested the application across different screen sizes.
+- Debugged and fixed issues during development.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Future Improvements
+- **Database Integration:** Connect the `/api/lead` route to a real CRM (e.g., Salesforce, HubSpot) or database (PostgreSQL/Prisma).
+- **Authentication:** Add NextAuth.js for a portal area if users need to log in to view enterprise progress.
+- **Headless CMS:** Integrate Sanity or Contentful to allow marketing teams to update FAQs, Programs, and Testimonials without code deployments.
+- **Advanced Analytics:** Implement tracking for form submissions, scroll depth, and video engagement.
