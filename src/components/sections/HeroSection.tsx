@@ -11,18 +11,14 @@ const features = [
 ];
 
 export function HeroSection() {
-  const scrollToContact = () => {
-    const el = document.getElementById("contact");
-    if (el) el.scrollIntoView({ behavior: "smooth" });
+  const openEnquiryModal = () => {
+    window.location.hash = "#enquire";
   };
 
   return (
     <section id="home" className="bg-white px-6 pt-5 pb-8">
-      {/* Card wrapper */}
       <div className="w-full max-w-[1180px] mx-auto rounded-3xl bg-[#eff5ff] overflow-hidden shadow-[0px_15px_60px_-15px_rgba(0,0,0,0.1),_0px_4px_25px_rgba(0,0,0,0.05)]">
-        {/* Inner container */}
         <div className="flex justify-between gap-8 px-8 md:px-12 md:flex-row flex-col-reverse">
-          {/* Left Content */}
           <div
             className="flex-1 max-w-[780px] pb-14 pt-16 md:pt-24 md:text-left text-center self-start"
             style={{ fontFamily: "'Circular Std', sans-serif" }}
@@ -39,7 +35,6 @@ export function HeroSection() {
               teams through expert learning.
             </p>
 
-            {/* Feature badges */}
             <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-4 mb-8 md:justify-start justify-center place-items-center sm:place-items-start">
               {features.map((f) => (
                 <span
@@ -64,16 +59,14 @@ export function HeroSection() {
               ))}
             </div>
 
-            {/* CTA */}
             <button
-              onClick={scrollToContact}
+              onClick={openEnquiryModal}
               className="w-full md:w-auto bg-blue-600 hover:bg-blue-700 active:translate-y-0 hover:-translate-y-px text-white font-bold text-sm px-8 py-3.5 rounded-lg shadow-[0_4px_14px_rgba(26,86,219,0.35)] hover:shadow-[0_6px_20px_rgba(26,86,219,0.45)] transition-all duration-200 cursor-pointer tracking-wide"
             >
               Enquire Now
             </button>
           </div>
 
-          {/* Right Image */}
           <div className="flex-1 relative min-h-[400px] mt-6 md:mt-10">
             <Image
               src="/corporate-big-hero-v4.webp"
